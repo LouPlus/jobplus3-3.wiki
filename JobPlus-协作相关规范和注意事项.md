@@ -20,6 +20,7 @@
 * [团队协作中的Github操作](https://www.jianshu.com/p/cc8491ea2446)
 * [Git pull和fetch的区别](https://ruby-china.org/topics/15729)
 * [Git rebase和merge的区别](https://segmentfault.com/q/1010000007704573/)
+* [Git-flow的工作流程](https://www.git-tower.com/learn/git/ebook/cn/command-line/advanced-topics/git-flow)
 
 ## 注意事项
 > 因为每个人都有自己的分支，所以一般不会出现冲突，但是当自己的分支提交到 dev分支的时候，需要注意以下几点
